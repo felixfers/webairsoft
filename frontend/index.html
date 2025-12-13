@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club de Airsoft - Inicio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="/" class="logo">AIRSOFT CLUB</a>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#miembros">Miembros</a></li>
+                <li><a href="#eventos">Eventos</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="admin/">Admin</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <h1>Club de Airsoft Táctico</h1>
+            <p>Pasíón, estrategia y camaradería</p>
+        </div>
+    </section>
+
+    <!-- Miembros -->
+    <section id="miembros" class="section">
+        <div class="container">
+            <h2>Nuestros Miembros</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-status="all">Todos</button>
+                <button class="filter-btn" data-status="active">Activos</button>
+                <button class="filter-btn" data-status="retired">Retirados</button>
+            </div>
+            <div id="members-container" class="members-grid">
+                <!-- Miembros cargados por JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Eventos -->
+    <section id="eventos" class="section bg-light">
+        <div class="container">
+            <h2>Próximos Eventos</h2>
+            <div id="events-container" class="events-list">
+                <!-- Eventos cargados por JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería -->
+    <section id="galeria" class="section">
+        <div class="container">
+            <h2>Galería</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://via.placeholder.com/300x200" alt="Partida 1">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://via.placeholder.com/300x200" alt="Partida 2">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://via.placeholder.com/300x200" alt="Equipo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Club de Airsoft. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

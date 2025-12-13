@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Administración</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <div class="admin-container">
+        <aside class="sidebar">
+            <h2>Admin Panel</h2>
+            <ul>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#members">Miembros</a></li>
+                <li><a href="#events">Eventos</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#gallery">Galería</a></li>
+            </ul>
+        </aside>
+        
+        <main class="admin-main">
+            <header class="admin-header">
+                <h1>Bienvenido, Admin</h1>
+                <button id="logout-btn">Cerrar Sesión</button>
+            </header>
+            
+            <section id="login-section">
+                <h2>Iniciar Sesión</h2>
+                <form id="login-form">
+                    <input type="text" id="username" placeholder="Usuario" required>
+                    <input type="password" id="password" placeholder="Contraseña" required>
+                    <button type="submit">Entrar</button>
+                </form>
+            </section>
+            
+            <section id="dashboard" class="hidden">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>Miembros Activos</h3>
+                        <p id="active-members">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Próximos Eventos</h3>
+                        <p id="upcoming-events">0</p>
+                    </div>
+                </div>
+                
+                <div class="admin-actions">
+                    <button onclick="showForm('member')">+ Nuevo Miembro</button>
+                    <button onclick="showForm('event')">+ Nuevo Evento</button>
+                    <button onclick="showForm('blog')">+ Nueva Entrada</button>
+                </div>
+                
+                <!-- Formularios dinámicos se cargarán aquí -->
+                <div id="forms-container"></div>
+            </section>
+        </main>
+    </div>
+    
+    <script src="admin.js"></script>
+</body>
+</html>
